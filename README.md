@@ -16,8 +16,9 @@ for a single office with a standard load profile. Here I use measured consumptio
    with the best settings per site.
 4. Compare the savings: how much does tuning add, and for which sites?
 
-Only the consumption is measured. The battery and the solar panels are assumptions, so the results will
-be suited to comparing strategies, not to predicting what a company would save.
+The consumption is measured, and the prices and weather are real. The battery and the solar panels are
+assumed: the sites do not actually have them. The results will therefore be suited to comparing
+strategies, not to predicting what a company would save.
 
 ## Notebooks
 
