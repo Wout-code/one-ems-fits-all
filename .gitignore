@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv
+
+# Secrets
+.env
+
+# Data: ~2 GB, download instead (see README)
+data/
+
+# Personal notes, not for the repo
+CLAUDE.md
+z.TODO.md
