@@ -26,10 +26,13 @@ strategies, not to predicting what a company would save.
 |---|---|---|
 | `0.5-vea-exploration` | How large are the sites, and how flat is their load? | Exploration only |
 | `0.6-vea-intensive` | Which sites qualify for the German discount for intensive grid usage? | 31 sites, in the rest group |
-| `0.7-vea-atypical` | Which sites qualify for the German discount for atypical grid usage? | Not decided yet |
+| `0.7-vea-atypical` | Which sites qualify for the German discount for atypical grid usage? | 416 sites, in the rest group with 140 that cannot be assessed |
 
 The discounts matter because they can change how a company uses electricity, and they do not apply under
 the Dutch tariffs used here.
+
+The sites in the rest group are not used for now. Which sites belong there may still change: some of them
+probably meet the rules by coincidence, without adapting their load to the discount.
 
 ## Data
 
